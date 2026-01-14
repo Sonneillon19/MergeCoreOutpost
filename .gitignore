@@ -1,0 +1,41 @@
+# =========================
+# Unity / C# (recomendado)
+# =========================
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# JetBrains Rider / IntelliJ
+.idea/
+*.sln.iml
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# Unity Cache Server
+*.unitypackage
+*.pidb.meta
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Crash / diagnostics
+sysinfo.txt
+
+# Addressables cache (si aplica)
+**/[Aa]ssets/[Aa]ddressableAssetsData/*/*.bin*
